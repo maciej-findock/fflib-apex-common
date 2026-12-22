@@ -1,3 +1,29 @@
+# FinDock fork of FFLib Apex Common
+
+FinDock maintains this fork of [fflib-apex-common](https://github.com/apex-enterprise-patterns/fflib-apex-common) for PaymentHub and other FinDock packages.
+
+## Branches
+
+| Branch | Purpose |
+| --- | --- |
+| [`develop`](https://github.com/maciej-findock/fflib-apex-common/tree/develop) | Default branch for FinDock changes and selected upstream fixes. Start feature branches here and target this branch in pull requests. |
+| [`master`](https://github.com/maciej-findock/fflib-apex-common/tree/master) | Upstream baseline. Update it only when synchronizing with upstream. It may lag behind upstream between updates. |
+
+## Contributing
+
+1. Check whether upstream already has a fix. If you bring one into `develop`, link the upstream pull request or commit and explain any adaptations.
+2. Keep changes focused and avoid unrelated formatting so future upstream merges are easier to review.
+3. Run the relevant tests and include the results in your pull request. For currency handling, verify both single-currency and multi-currency behavior.
+4. When updating a FinDock package that includes a copy of this library, link the corresponding change in this fork so maintainers can track both versions.
+
+## Synchronizing with upstream
+
+1. Fast-forward this fork’s `master` to [upstream `master`](https://github.com/apex-enterprise-patterns/fflib-apex-common/tree/master). If the branches have diverged, investigate before proceeding.
+2. Open a pull request from this fork’s `master` into `develop`. Check for conflicts with FinDock customizations and fixes already brought over individually.
+3. Review the diff and run the tests before merging. Validate the merged version in each consuming package before rolling it out.
+
+---
+
 FFLib Apex Common
 =================
 
@@ -59,4 +85,3 @@ Documentation
 - [Preview of Advanced Apex Patterns Session (Application Factory and ApexMocks Features)](http://andyinthecloud.com/2014/08/26/preview-of-advanced-apex-enterprise-patterns-session/)
 - [Unit Testing with the Domain Layer](http://andyinthecloud.com/2014/03/23/unit-testing-with-the-domain-layer/)
 - [FinancialForce Apex Common Updates](http://andyinthecloud.com/2014/06/28/financialforce-apex-common-updates/)
-
